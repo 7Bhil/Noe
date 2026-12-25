@@ -25,7 +25,7 @@ import { projects } from '../data/content.js'
           :key="project.id"
           class="project reveal"
           :class="{ 'project--placeholder': project.placeholder }"
-          :data-delay="index * 110"
+          :data-delay="(index % 3) * 70"
         >
           <div class="project__visual" :class="`project__visual--${(index % 3) + 1}`">
             <img

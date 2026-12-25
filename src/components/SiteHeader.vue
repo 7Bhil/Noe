@@ -18,11 +18,19 @@ function closeMenu() {
   menuOpen.value = false
 }
 
+function handleKeydown(event) {
+  if (event.key === 'Escape' && menuOpen.value) {
+    closeMenu()
+  }
+}
+
 watch(menuOpen, (isOpen) => {
   document.body.style.overflow = isOpen ? 'hidden' : ''
 })
 
 onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+
   const sections = links
     .map((link) => document.querySelector(link.href))
     .filter(Boolean)
@@ -40,6 +48,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
   observer?.disconnect()
   document.body.style.overflow = ''
 })

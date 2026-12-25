@@ -91,7 +91,7 @@ const marqueeItems = [
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <template v-for="copy in 2" :key="copy">
+        <template v-for="copy in 4" :key="copy">
           <span v-for="item in marqueeItems" :key="`${copy}-${item}`" class="marquee__item">
             {{ item }}
             <span class="marquee__star">✳</span>
