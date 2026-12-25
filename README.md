@@ -42,16 +42,16 @@ Pour changer de photo, dépose le nouveau fichier dans `public/images/` puis met
 
 ### Ajouter un projet
 
-1. Place l'image dans `public/projets/` (par exemple `public/projets/logo-client.jpg`).
-2. Remplace un projet placeholder dans `projects` :
+1. Place l'image optimisée dans `public/images/projets/` (par exemple `public/images/projets/logo-client.jpg`).
+2. Ajoute une entrée dans `projects` (`src/data/content.js`) :
 
 ```js
 {
-  id: 1,
+  id: 9,
   title: 'Nom du projet',
   category: 'Identité visuelle',
   description: 'Courte description du projet.',
-  image: '/projets/logo-client.jpg',
+  image: '/images/projets/logo-client.jpg',
 }
 ```
 
@@ -78,6 +78,15 @@ public/
     logo-mark.png
     noe-portrait-hero.jpg
     noe-portrait-about.jpg
+    projets/
+      goreparr-identite.jpg
+      tastee-com-imprimerie.jpg
+      noe-tkp-clasico-day.jpg
+      noe-art-conception-fete-des-meres.jpg
+      kpanmans-affiche.jpg
+      vano-baby-concert.jpg
+      uecc-webinaire.jpg
+      gracias-store-affiche.jpg
 ```
 
 ## Charte

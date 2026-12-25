@@ -14,8 +14,8 @@ import { projects } from '../data/content.js'
           <h2 class="section-title reveal reveal--mask">Réalisations sélectionnées.</h2>
         </div>
         <p class="projects__note reveal">
-          Identités visuelles, logos et supports de communication — une sélection de
-          travaux à découvrir prochainement.
+          Identité visuelle, print, affichage et design pour les réseaux sociaux —
+          une sélection de réalisations pour marques, agences et événements.
         </p>
       </div>
 

@@ -146,11 +146,23 @@ Dans le cadre de cette formation, j'ai effectué un stage académique de trois m
 - **Numéro / libellé** : `03` — `Projets`
 - **Titre** : Réalisations sélectionnées.
 - **Note** :
-  > Identités visuelles, logos et supports de communication — une sélection de travaux à découvrir prochainement.
-- **État actuel** : 3 emplacements « Projet à venir » marqués « À compléter » :
-  1. Identité visuelle
-  2. Logo
-  3. Support de communication
+  > Identité visuelle, print, affichage et design pour les réseaux sociaux — une sélection de réalisations pour marques, agences et événements.
+- **Mise en page** : grille en maçonnerie (3 colonnes desktop, 2 tablette, 1 mobile) pour respecter les ratios variés des visuels.
+
+### Réalisations affichées (8)
+
+| # | Projet | Catégorie | Image |
+| --- | --- | --- | --- |
+| 1 | GoRéparr — Identité visuelle | Identité visuelle | `goreparr-identite.jpg` |
+| 2 | TASTEE COM — Supports d’imprimerie | Print / Communication | `tastee-com-imprimerie.jpg` |
+| 3 | Noé Tkp — Clásico Day | Design sport / Réseaux sociaux | `noe-tkp-clasico-day.jpg` |
+| 4 | Noé Art Conception — Fête des mères | Communication / Réseaux sociaux | `noe-art-conception-fete-des-meres.jpg` |
+| 5 | Les Kpanmans de Ebo — Affiche | Affiche / Food | `kpanmans-affiche.jpg` |
+| 6 | Vano Baby — 10 ans du Gang | Affiche événementielle | `vano-baby-concert.jpg` |
+| 7 | UECC-UAC — Webinaire | Événementiel / Social | `uecc-webinaire.jpg` |
+| 8 | Gracias Store — Affiche services | Commerce / Affiche | `gracias-store-affiche.jpg` |
+
+Les images optimisées (~1 Mo au total) sont dans `public/images/projets/`. Les sources brutes (~1,6 Go, avec doublons imbriqués) restent dans le dossier `Mes projets (Noé TOKPOHOZIN)/` à la racine et ne sont pas versionnées.
 
 ### Champs prévus pour chaque projet
 
@@ -158,8 +170,8 @@ Dans le cadre de cette formation, j'ai effectué un stage académique de trois m
 - `title`
 - `category`
 - `description`
-- `image` (ex. `/projets/mon-projet.jpg` dans `public/projets/`)
-- `placeholder` (à supprimer pour un vrai projet)
+- `image` (ex. `/images/projets/mon-projet.jpg` dans `public/images/projets/`)
+- `placeholder` (optionnel, pour un emplacement vide)
 
 ---
 
@@ -243,7 +255,16 @@ npm run preview  # prévisualisation du build
 │       ├── logo-noe-art-conception.png
 │       ├── logo-mark.png
 │       ├── noe-portrait-hero.jpg
-│       └── noe-portrait-about.jpg
+│       ├── noe-portrait-about.jpg
+│       └── projets/
+│           ├── goreparr-identite.jpg
+│           ├── tastee-com-imprimerie.jpg
+│           ├── noe-tkp-clasico-day.jpg
+│           ├── noe-art-conception-fete-des-meres.jpg
+│           ├── kpanmans-affiche.jpg
+│           ├── vano-baby-concert.jpg
+│           ├── uecc-webinaire.jpg
+│           └── gracias-store-affiche.jpg
 └── src/
     ├── App.vue
     ├── main.js
