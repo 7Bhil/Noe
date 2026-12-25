@@ -162,7 +162,7 @@ Dans le cadre de cette formation, j'ai effectué un stage académique de trois m
 | 7 | UECC-UAC — Webinaire | Événementiel / Social | `uecc-webinaire.jpg` |
 | 8 | Gracias Store — Affiche services | Commerce / Affiche | `gracias-store-affiche.jpg` |
 
-Les images optimisées (~1 Mo au total) sont dans `public/images/projets/`. Les sources brutes (~786 Mo) restent dans le dossier `Mes projets (Noé TOKPOHOZIN)/` à la racine et ne sont pas versionnées. La copie imbriquée en doublon (~786 Mo) a été supprimée après vérification (fichiers identiques), et le dossier `dist/` (régénérable) a été nettoyé.
+Les images optimisées (~1 Mo au total) sont dans `public/images/projets/`. Les sources brutes ont été supprimées du projet après validation (doublon imbriqué retiré, puis dossier sources supprimé) ; le dossier `dist/` (régénérable) a aussi été nettoyé. Poids du projet : ~1,6 Go → ~47 Mo (dont `node_modules`).
 
 ### Champs prévus pour chaque projet
 

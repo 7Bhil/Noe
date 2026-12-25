@@ -3,7 +3,3 @@ dist
 dist-ssr
 *.local
 .DS_Store
-
-# Sources brutes des projets (~786 Mo). Doublon imbriqué supprimé.
-# Les versions optimisées pour le site sont dans public/images/projets/.
-Mes projets (Noé TOKPOHOZIN)/
