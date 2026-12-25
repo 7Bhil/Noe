@@ -11,7 +11,7 @@ import { projects } from '../data/content.js'
             <span class="section-label__index">03</span>
             Projets
           </p>
-          <h2 class="section-title reveal">Réalisations sélectionnées.</h2>
+          <h2 class="section-title reveal reveal--mask">Réalisations sélectionnées.</h2>
         </div>
         <p class="projects__note reveal">
           Identités visuelles, logos et supports de communication — une sélection de
@@ -25,6 +25,7 @@ import { projects } from '../data/content.js'
           :key="project.id"
           class="project reveal"
           :class="{ 'project--placeholder': project.placeholder }"
+          :data-delay="index * 110"
         >
           <div class="project__visual" :class="`project__visual--${(index % 3) + 1}`">
             <img

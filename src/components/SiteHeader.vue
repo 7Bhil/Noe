@@ -1,5 +1,6 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { profile } from '../data/content.js'
 
 const links = [
   { label: 'Accueil', href: '#accueil' },
@@ -48,7 +49,13 @@ onBeforeUnmount(() => {
   <header class="header">
     <div class="container header__inner">
       <a href="#accueil" class="brand" aria-label="Noé Art Conception — retour à l'accueil">
-        <span class="brand__mark" aria-hidden="true">N</span>
+        <img
+          :src="profile.logoMark"
+          alt=""
+          class="brand__mark"
+          width="115"
+          height="120"
+        />
         <span class="brand__text">
           <span class="brand__name">Noé Art Conception</span>
           <span class="brand__sub">Designer graphique</span>

@@ -13,7 +13,7 @@ const year = new Date().getFullYear()
         Contact
       </p>
 
-      <h2 class="contact__title reveal">
+      <h2 class="contact__title reveal reveal--mask">
         Parlons de<br />
         votre <span class="contact__title-accent">projet</span><span aria-hidden="true">.</span>
       </h2>

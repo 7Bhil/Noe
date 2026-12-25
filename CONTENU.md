@@ -11,7 +11,9 @@ Document de référence regroupant tout le contenu et les éléments utilisés s
 - **Rôle** : Designer graphique
 - **Localisation** : Cotonou, Bénin
 - **Signature** : Noé Art Conception — Designer graphique
-- **Photo** : à fournir (emplacement prévu dans `public/`, champ `photo` dans `src/data/content.js`)
+- **Logo** : fourni (anneau bleu ouvert, monogramme « na » noir/bleu, texte « Noé art Conception »), utilisé dans l’en-tête et en badge sur le portrait
+- **Photo d’accueil** : `public/images/noe-portrait-hero.jpg` (recadrage 4:5 du portrait close-up)
+- **Photo À propos** : `public/images/noe-portrait-about.jpg` (portrait à son espace de travail)
 
 ### Accroche (hero)
 
@@ -80,10 +82,10 @@ Document de référence regroupant tout le contenu et les éléments utilisés s
   - Logo & identité visuelle
   - Supports de communication
 - **Visuel portrait** :
-  - Affiche la photo si renseignée
-  - Sinon visuel monogramme `N` sur fond noir avec cercle bleu
-  - Badge : `NAC®`
+  - Affiche la photo d’accueil `noe-portrait-hero.jpg`
+  - Badge : logo officiel Noé Art Conception (pastille blanche ronde)
   - Étiquette : `Disponible pour vos projets`
+  - Un visuel monogramme `N` reste prévu en secours si la photo est retirée
 - **Bandeau défilant** (bleu, texte noir) :
   - Création de logo
   - Identité visuelle
@@ -100,6 +102,10 @@ Document de référence regroupant tout le contenu et les éléments utilisés s
 - **Signature** :
   - Noé Tchègoun TOKPOHOZIN
   - Noé Art Conception
+
+### Image associée
+
+- `public/images/noe-portrait-about.jpg` : portrait de Noé à son espace de travail, affiché sous la signature avec ombre pleine bleue.
 
 ### Biographie
 
@@ -201,8 +207,15 @@ Dans le cadre de cette formation, j'ai effectué un stage académique de trois m
 - Responsive : desktop, tablette, mobile
 - Menu mobile et verrouillage du défilement quand il est ouvert
 - Suivi de la section active dans la navigation
-- Animations d’apparition au défilement (`IntersectionObserver`)
-- Respect de `prefers-reduced-motion`
+- Animations d’apparition au défilement (`IntersectionObserver`) avec filet de sécurité pour les sauts d’ancre / défilement rapide
+- Titre du hero révélé ligne par ligne (masque + glissement), titres de sections en révélation masquée
+- Apparitions en cascade des grilles (infos clés, domaines, projets)
+- Parallaxe légère du hero (texte et portrait) au défilement
+- Barre de progression de lecture en haut de page
+- Survol du portrait : léger décalage ; cartes projets : soulèvement + ombre bleue + zoom image
+- Bandeau défilant qui se met en pause au survol
+- Menu mobile : liens et bouton en apparition décalée
+- Respect de `prefers-reduced-motion` (animations et parallaxe désactivées)
 - Liens externes ouverts dans un nouvel onglet avec `rel="noopener noreferrer"`
 - Balises SEO de base : titre, description, Open Graph, favicon, `lang="fr"`
 
@@ -225,7 +238,12 @@ npm run preview  # prévisualisation du build
 ├── README.md
 ├── CONTENU.md
 ├── public/
-│   └── favicon.svg
+│   ├── favicon.png
+│   └── images/
+│       ├── logo-noe-art-conception.png
+│       ├── logo-mark.png
+│       ├── noe-portrait-hero.jpg
+│       └── noe-portrait-about.jpg
 └── src/
     ├── App.vue
     ├── main.js
@@ -241,6 +259,17 @@ npm run preview  # prévisualisation du build
         ├── ContactSection.vue
         └── SocialIcon.vue
 ```
+
+### Images analysées et intégrées
+
+| Source | Analyse | Utilisation |
+| --- | --- | --- |
+| `703121015_837597226046757_2194589195755822960_n.jpg` (1007×1007) | Logo officiel sur fond blanc : anneau bleu ouvert, monogramme « na » noir/bleu, texte « Noé art Conception » | Détouré puis recadré : logo complet en badge sur le portrait et monogramme en en-tête + favicon |
+| `IMG-20261218-WA0014.jpg.jpeg` (1501×1183) | Portrait close-up, cadrage horizontal, bonne netteté, regard tourné de côté | Recadré en 4:5 (900×1125, 130 Ko) pour la photo d’accueil |
+| `IMG-20261218-WA0012.jpg.jpeg` (1214×1600) | Plan plus large à son espace de travail, ordinateur et table visibles, cadrage vertical | Recadré en 4:5 (900×1125, 113 Ko) pour la section À propos |
+| `IMG-20261218-WA0013.jpg.jpeg` (1220×1600) | Variante très proche de la WA0012 (même scène, cadrage légèrement différent) | Conservée comme alternative, non affichée pour éviter un doublon |
+
+Les fichiers sources d’origine sont conservés à la racine du projet ; les versions optimisées pour le web sont dans `public/images/`.
 
 ### Source de vérité du site
 

@@ -29,12 +29,16 @@ Les contenus affichés sont lus depuis **`src/data/content.js`** :
 - `services` : service et domaines de création ;
 - `projects` : réalisations affichées dans la section Projets.
 
-### Ajouter la photo
+### Photos et logo
 
-1. Place la photo dans `public/` (par exemple `public/photo-noe.jpg`).
-2. Renseigne `photo: '/photo-noe.jpg'` dans `profile` (fichier `src/data/content.js`).
+Les images optimisées sont dans `public/images/` :
 
-En attendant, un visuel monogramme « N » s'affiche automatiquement.
+- `noe-portrait-hero.jpg` : portrait recadré 4:5 pour l'accueil (source `IMG-20261218-WA0014.jpg.jpeg`) ;
+- `noe-portrait-about.jpg` : portrait à son espace de travail pour « À propos » (source `IMG-20261218-WA0012.jpg.jpeg`) ;
+- `logo-noe-art-conception.png` : logo officiel détouré et optimisé (source `703121015_837597226046757_2194589195755822960_n.jpg`) ;
+- `logo-mark.png` : monogramme extrait du logo pour l'en-tête.
+
+Pour changer de photo, dépose le nouveau fichier dans `public/images/` puis mets à jour `photo` ou `aboutPhoto` dans `profile` (`src/data/content.js`).
 
 ### Ajouter un projet
 
@@ -68,7 +72,12 @@ src/
     ContactSection.vue
     SocialIcon.vue
 public/
-  favicon.svg
+  favicon.png
+  images/
+    logo-noe-art-conception.png
+    logo-mark.png
+    noe-portrait-hero.jpg
+    noe-portrait-about.jpg
 ```
 
 ## Charte

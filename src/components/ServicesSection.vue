@@ -13,7 +13,7 @@ const service = services[0]
       </p>
 
       <div class="services__grid">
-        <h2 class="services__title reveal">
+        <h2 class="services__title reveal reveal--mask">
           Création de
           <span class="services__accent">logo</span>
           visuel
@@ -34,7 +34,7 @@ const service = services[0]
       </div>
 
       <ul class="domains" aria-label="Domaines de création">
-        <li v-for="(domain, index) in service.domains" :key="domain" class="domains__item reveal">
+        <li v-for="(domain, index) in service.domains" :key="domain" class="domains__item reveal" :data-delay="index * 90">
           <span class="domains__index">0{{ index + 1 }}</span>
           <span class="domains__name">{{ domain }}</span>
           <span class="domains__arrow" aria-hidden="true">↗</span>

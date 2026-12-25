@@ -7,8 +7,11 @@ export const profile = {
   brand: 'Noé Art Conception',
   role: 'Designer graphique',
   location: 'Cotonou, Bénin',
-  // Ajoute une photo dans public/ (ex. "/photo-noe.jpg") puis renseigne le chemin ici.
-  photo: '',
+  // Photos et logo optimisés pour le web (sources dans public/images/).
+  photo: '/images/noe-portrait-hero.jpg',
+  aboutPhoto: '/images/noe-portrait-about.jpg',
+  logo: '/images/logo-noe-art-conception.png',
+  logoMark: '/images/logo-mark.png',
   tagline:
     "Identités visuelles, logos et supports de communication qui donnent de la présence à vos idées.",
   bio: [

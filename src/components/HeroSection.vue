@@ -20,10 +20,16 @@ const marqueeItems = [
         </p>
 
         <h1 class="hero__title">
-          <span class="hero__line reveal">Noé</span>
-          <span class="hero__line hero__line--name reveal">TOKPOHOZIN</span>
+          <span class="hero__line reveal">
+            <span class="hero__line-inner">Noé</span>
+          </span>
+          <span class="hero__line hero__line--name reveal">
+            <span class="hero__line-inner">TOKPOHOZIN</span>
+          </span>
           <span class="hero__line hero__line--role reveal">
-            <span class="highlight">Designer</span> graphique
+            <span class="hero__line-inner">
+              <span class="highlight">Designer</span> graphique
+            </span>
           </span>
         </h1>
 
@@ -51,6 +57,9 @@ const marqueeItems = [
               :src="profile.photo"
               :alt="`Portrait de ${profile.firstName} ${profile.lastName}, designer graphique`"
               class="portrait__img"
+              width="900"
+              height="1125"
+              fetchpriority="high"
             />
             <div v-else class="portrait__fallback" aria-hidden="true">
               <span class="portrait__circle"></span>
@@ -63,7 +72,14 @@ const marqueeItems = [
             </div>
           </div>
 
-          <span class="portrait__badge" aria-hidden="true">NAC®</span>
+          <span class="portrait__badge">
+            <img
+              :src="profile.logo"
+              :alt="`Logo ${profile.brand}`"
+              width="256"
+              height="256"
+            />
+          </span>
 
           <p class="portrait__tag">
             <span class="portrait__dot" aria-hidden="true"></span>
